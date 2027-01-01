@@ -1,6 +1,8 @@
 {
   "name": "ti4-private-advisor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Private rules help and coaching for one player at a TI4 table",
-  "author": { "name": "TI4 Table Tools" }
+  "author": {
+    "name": "TI4 Table Tools"
+  }
 }

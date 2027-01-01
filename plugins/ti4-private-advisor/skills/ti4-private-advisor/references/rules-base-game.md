@@ -1,5 +1,7 @@
 # Base-game rules summary
 
+Also the foundation for expansion games: read the expansion files too, because they change Construction, Warfare, gravity rifts and some agendas.
+
 Summarized from the Living Rules Reference (LRR) v2.0. Numbers are LRR sections. Check the LRR itself for anything close or disputed.
 
 Contents: Precedence and timing | Round | Actions | Tactical action | Movement and anomalies | Space combat | Invasion | Production and limits | Objectives and winning | Strategy cards | Agendas | Deals and promissory notes | Errata | Often-missed FAQ rulings
@@ -112,7 +114,7 @@ These components were corrected. Check the exact wording in the LRR, since older
 ## Often-missed FAQ rulings (LRR pp. 40-44)
 - A "0" on a die is 10.
 - Plasma Scoring adds one die per roll, not per unit.
-- Planetary Shield doesn't stop the **original** X-89 Bacterial Weapon. The Codex replacement differs; see `codex-replacements.md`.
+- Planetary Shield doesn't stop the **original** X-89 Bacterial Weapon. Later versions differ; see `codex-replacements.md`.
 - Sarween Tools works only with the Production ability.
 - Political Secret blocks only faction abilities a player chooses to use, not passive ones or faction technology.
 - Sabotage is played after targets are chosen but before anything resolves or dice are rolled.

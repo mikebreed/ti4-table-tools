@@ -2,7 +2,7 @@
 
 A Claude plugin that gives each Twilight Imperium 4th Edition player private rules help and coaching, without revealing their hand to the table.
 
-It covers the base game with the Codex Volume I replacement cards, and reads map strings from https://keeganw.github.io/ti4/.
+It covers the base game, Prophecy of Kings, Thunder's Edge and the Codex replacement cards. Each game can use any mix. It reads map strings from https://keeganw.github.io/ti4/.
 
 ## Install
 
@@ -20,6 +20,6 @@ Change the files in `plugins/ti4-private-advisor`, raise `version` in its `.clau
 
 ## Notes
 
-Unofficial and not affiliated with or endorsed by Fantasy Flight Games. Twilight Imperium is their trademark. The rulebooks are not included; the plugin links to the publisher's copies. Rules summaries are paraphrased and may contain mistakes, so check the official rules for disputes.
+Unofficial and not affiliated with or endorsed by Fantasy Flight Games. Twilight Imperium is their trademark. The rulebooks are not included; the plugin links to the publisher's copies. Tile data and layouts were checked against KeeganW/ti4 and AsyncTI4. Rules summaries are paraphrased and may contain mistakes, so check the official rules for disputes.
 
 In Claude Code: `/plugin install ti4-private-advisor --marketplace mikebreed/ti4-table-tools`
