@@ -1,0 +1,12 @@
+{
+  "name": "ti4-table-tools",
+  "description": "Unofficial helpers for Twilight Imperium 4th Edition players",
+  "owner": { "name": "TI4 Table Tools" },
+  "plugins": [
+    {
+      "name": "ti4-private-advisor",
+      "source": "./plugins/ti4-private-advisor",
+      "description": "Private rules help and coaching for one player at a TI4 table"
+    }
+  ]
+}
